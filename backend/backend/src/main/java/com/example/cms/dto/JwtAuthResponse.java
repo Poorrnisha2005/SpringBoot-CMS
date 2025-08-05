@@ -1,0 +1,22 @@
+package com.example.cms.dto;
+
+import lombok.AllArgsConstructor;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.util.List;
+
+@Data
+@AllArgsConstructor
+@NoArgsConstructor
+public class JwtAuthResponse {
+    private String accessToken;
+    private String tokenType = "Bearer";
+    private String username;
+    private String email;
+    private List<String> roles;
+    
+    public JwtAuthResponse(String accessToken) {
+        this.accessToken = accessToken;
+    }
+}
